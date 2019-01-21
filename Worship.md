@@ -1,3 +1,3 @@
 ### Worship Events
 
-`schedule event as "Chapel" every week on Sunday at 8:00am until 9:00am`
+`schedule event as "Chapel" every week on Sunday at 8:45am until 10:00am`
