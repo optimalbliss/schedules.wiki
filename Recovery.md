@@ -1,3 +1,3 @@
 ### Recovery Events
 
-`schedule event as "Recovery" every week on Wednesday at 8:00am until 9:00am`
+`schedule event as "Recovery Meeting" every week on Tuesday at 7:00pm until 8:00pm`
